@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this note, please cite it as below."
+type: report
+title: "The Misalignment Radar: showing an organisation where it disagrees with itself, without anyone in the chain of command reading anyone else's notes"
+authors:
+  - family-names: Vespucci
+    given-names: Sandro
+    affiliation: Azeon
+version: "1.0"
+doi: 10.5281/zenodo.24866818
+date-released: 2026-12-05
+license: CC-BY-4.0
+repository-code: "https://github.com/sandrovespucci-im/misalignment-radar"
+keywords:
+  - organisational silence
+  - person-governed AI memory
+  - Human Context Protocol
+  - work memory
+  - aggregation
